@@ -1,7 +1,7 @@
 {
-    "name": "voxel-backend",
+    "name": "vision-ai",
     "version": "1.0.0",
-    "description": "Backend API for Nova AI Web Page Audio Reader",
+    "description": "Backend API for VisionAI Web Page Audio Reader",
     "main": "src/index.js",
     "type": "module",
     "scripts": {
@@ -9,7 +9,7 @@
         "dev": "node --watch src/index.js"
     },
     "keywords": [
-        "nova-ai",
+        "vision-ai",
         "audio",
         "reader",
         "gemini",
